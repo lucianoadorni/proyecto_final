@@ -16,6 +16,14 @@ const showSection = (target) => {
         return;
     }
 
+    if (target === "footer" && footer) {
+        // If we're already in the shop, just scroll to footer without hiding it
+        if (!shopSection.classList.contains("is-hidden")) {
+            footer.scrollIntoView({ behavior: "smooth" });
+            return;
+        }
+    }
+
     // default to index for any other target
     shopSection.classList.add("is-hidden");
     indexSection.classList.remove("is-hidden");
