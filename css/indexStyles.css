@@ -1,0 +1,74 @@
+/* LANDING PAGE */
+header {
+    position: relative;
+    width: 100dvw;
+    height: 100dvh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+#middleLogo {
+    width: 70%;
+    z-index: 1;
+}
+
+header video {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    object-fit: cover;
+    object-position: center center;
+    z-index: -1;
+}
+
+/* SHOP */
+#theShop {
+    display: none;
+}
+
+#miniShop {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(2, auto);
+    gap: 5px;
+    width: 100%;
+    padding-bottom: 1em;
+}
+
+#miniShop a {
+    color: var(--notWhite);
+    text-decoration: none;
+}
+
+.squareShop {
+    width: 100%;
+    max-width: 500px;
+    height: 50vmin;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.squareShop img{
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    transition: 0.2s;
+}
+
+.squareShop div {
+    margin: 1em 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.squareShop div h2 {
+    font-size: 0.8em;
+}

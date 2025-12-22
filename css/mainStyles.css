@@ -1,0 +1,107 @@
+:root {
+    --notBlack: rgb(25, 25, 25);
+    --notWhite: rgb(244, 244, 244);
+    --thisRed: #ea1b4b;
+}
+
+/* font link. */
+@font-face {
+    font-family: 'BespokeSerif';
+    src: url('../fonts/BespokeSerif-Regular.ttf') format('truetype');
+}
+
+/* BASIC SETTINGS. */
+* {
+    padding: 0;
+    margin: 0;
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--notBlack);
+    color: var(--notWhite);
+    font-family: "BespokeSerif", serif;
+}
+
+/* NAV BAR. */
+nav {
+    position: fixed;
+    padding: 1em;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    z-index: 2;
+}
+
+nav #mainLogo {
+    width: 20%;
+}
+
+nav #mainLogo img {
+    width: 100%;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    padding: 1em;
+    border-radius: 20px;
+    background-color: rgba(255, 255, 255, 0.12);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    backdrop-filter: blur(8px) saturate(120%);
+    -webkit-backdrop-filter: blur(2px) saturate(120%);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.25);
+}
+
+nav ul li {
+    margin: 0 1em; 
+}
+
+nav ul li a {
+    mix-blend-mode: difference;
+    color: var(--notWhite);
+    text-decoration: none;
+    transition: 0.2s;
+}
+
+nav ul li a:hover {
+    color: var(--thisRed);
+}
+
+/* FOOTER */
+footer {
+    padding: 2em;
+    display: flex;
+    justify-content: space-around;
+    background-color: var(--notWhite);
+    color: var(--notBlack);
+}
+
+footer div:nth-child(1) {
+    width: 30%;
+}
+
+footer div form input {
+    font-family: "BespokeSerif", serif;
+    padding: 1em;
+    border: 1px var(--notBlack) solid;
+    background-color: var(--notBlack);
+    color: var(--notWhite);
+    transition: 0.2s;
+}
+
+footer div form input[type=email]:focus-visible {
+    outline: none;
+    border: 1px var(--thisRed) solid;
+}
+
+footer div form input[type=submit]:hover {
+    background-color: var(--notWhite);
+    color: var(--notBlack);
+    border: 1px var(--thisRed) solid;
+}
+
+footer div iframe,
+footer div form {
+    margin-top: 2em;
+}
