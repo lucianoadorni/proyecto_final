@@ -35,10 +35,15 @@ nav {
 
 nav #mainLogo {
     width: 20%;
+    background: none;
+    border: none;
+    padding: 0;
+    cursor: pointer;
 }
 
 nav #mainLogo img {
     width: 100%;
+    display: block;
 }
 
 nav ul {
@@ -57,14 +62,20 @@ nav ul li {
     margin: 0 1em; 
 }
 
-nav ul li a {
+nav ul li a,
+nav ul li button {
     mix-blend-mode: difference;
     color: var(--notWhite);
     text-decoration: none;
     transition: 0.2s;
+    background: none;
+    border: none;
+    font: inherit;
+    cursor: pointer;
 }
 
-nav ul li a:hover {
+nav ul li a:hover,
+nav ul li button:hover {
     color: var(--thisRed);
 }
 

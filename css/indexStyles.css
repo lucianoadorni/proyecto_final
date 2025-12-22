@@ -25,7 +25,11 @@ header video {
 
 /* SHOP */
 #theShop {
-    display: none;
+    display: block;
+}
+
+.is-hidden {
+    display: none !important;
 }
 
 #miniShop {

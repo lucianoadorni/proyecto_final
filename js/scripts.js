@@ -1,3 +1,37 @@
+const navButtons = document.querySelectorAll("nav [data-target]");
+const indexSection = document.getElementById("theIndex");
+const shopSection = document.getElementById("theShop");
+const footer = document.getElementById("footer");
+const logoButton = document.getElementById("mainLogo");
+
+const showSection = (target) => {
+    if (!indexSection || !shopSection) return;
+
+    if (target === "shop") {
+        indexSection.classList.add("is-hidden");
+        shopSection.classList.remove("is-hidden");
+        window.scrollTo({ top: 0, behavior: "smooth" });
+        return;
+    }
+
+    // default to index for any other target
+    shopSection.classList.add("is-hidden");
+    indexSection.classList.remove("is-hidden");
+
+    if (target === "footer" && footer) {
+        footer.scrollIntoView({ behavior: "smooth" });
+    } else {
+        window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+};
+
+navButtons.forEach((button) => {
+    button.addEventListener("click", () => showSection(button.dataset.target));
+});
+
+if (logoButton) {
+    logoButton.addEventListener("click", () => showSection("index"));
+}
 
 // hover change image on shop.
 const shopImg = document.querySelectorAll("#miniShop .squareShop img")

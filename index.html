@@ -15,11 +15,13 @@
 </head>
 <body>
     <nav>
-        <a id="mainLogo" href="index.html"><img src="media/logo.png" alt="brand logo"></a>
+        <button id="mainLogo" type="button" aria-label="Espada de Luna">
+            <img src="media/logo.png" alt="brand logo">
+        </button>
         <ul>
-            <li><a href="shop.html">SHOP</a></li>
-            <li><a href="">LATESTS DROPS</a></li>
-            <li><a href="#footer">ABOUT</a></li>
+            <li><button type="button" data-target="shop">SHOP</button></li>
+            <li><button type="button" data-target="index">LATESTS DROPS</button></li>
+            <li><button type="button" data-target="footer">ABOUT</button></li>
         </ul>
     </nav>
     <div id="theIndex">
@@ -28,7 +30,7 @@
             <video autoplay muted loop class="middleVideo" src="media/videoEspada.mp4"></video>
         </header>
     </div>
-    <div id="theShop">
+    <div id="theShop" class="is-hidden">
         <section id="miniShop">
             <a href="">
                 <div class="squareShop">
