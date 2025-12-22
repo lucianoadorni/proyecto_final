@@ -3,6 +3,7 @@ const indexSection = document.getElementById("theIndex");
 const shopSection = document.getElementById("theShop");
 const footer = document.getElementById("footer");
 const logoButton = document.getElementById("mainLogo");
+const bodyEl = document.body;
 
 const showSection = (target) => {
     if (!indexSection || !shopSection) return;
@@ -10,6 +11,7 @@ const showSection = (target) => {
     if (target === "shop") {
         indexSection.classList.add("is-hidden");
         shopSection.classList.remove("is-hidden");
+        bodyEl.classList.add("shop-visible");
         window.scrollTo({ top: 0, behavior: "smooth" });
         return;
     }
@@ -17,6 +19,7 @@ const showSection = (target) => {
     // default to index for any other target
     shopSection.classList.add("is-hidden");
     indexSection.classList.remove("is-hidden");
+    bodyEl.classList.remove("shop-visible");
 
     if (target === "footer" && footer) {
         footer.scrollIntoView({ behavior: "smooth" });
