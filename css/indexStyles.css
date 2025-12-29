@@ -10,6 +10,7 @@ header {
 }
 
 #middleLogo {
+    height: 100%;
     width: 70%;
     z-index: 1;
 }
@@ -75,4 +76,15 @@ header video {
 
 .squareShop div h2 {
     font-size: 0.8em;
+}
+
+/* DROPS */
+#latestDrops {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(2, auto);
+    justify-items: center;
+    gap: 5px;
+    width: 100%;
+    padding: 1em 0;
 }

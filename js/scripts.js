@@ -1,43 +1,56 @@
-const navButtons = document.querySelectorAll("nav [data-target]");
 const indexSection = document.getElementById("theIndex");
 const shopSection = document.getElementById("theShop");
+const dropsSection = document.getElementById("theDrops");
 const footer = document.getElementById("footer");
 const logoButton = document.getElementById("mainLogo");
-const bodyEl = document.body;
+const navButtons = document.querySelectorAll("nav ul li button");
+const stickyClass = "nav-sticky";
+const bodyElement = document.body;
+const sections = [indexSection, shopSection, dropsSection];
 
-const showSection = (target) => {
-    if (!indexSection || !shopSection) return;
+const hideSections = () => {
+    sections.forEach((section) => section?.classList.add("is-hidden"));
+};
 
-    if (target === "shop") {
-        indexSection.classList.add("is-hidden");
+const showSection = (section, afterShow) => {
+    hideSections();
+
+    const isShop = section === "shop" && shopSection;
+    const isDrops = section === "drops" && dropsSection;
+    const isIndex = !isShop && !isDrops && indexSection;
+
+    bodyElement.classList.toggle(stickyClass, Boolean(isShop || isDrops));
+
+    if (isShop) {
         shopSection.classList.remove("is-hidden");
-        bodyEl.classList.add("shop-visible");
-        window.scrollTo({ top: 0, behavior: "smooth" });
+    } else if (isDrops) {
+        dropsSection.classList.remove("is-hidden");
+    } else if (isIndex) {
+        indexSection.classList.remove("is-hidden");
+    }
+
+    if (typeof afterShow === "function") {
+        afterShow();
         return;
     }
 
-    if (target === "footer" && footer) {
-        // If we're already in the shop, just scroll to footer without hiding it
-        if (!shopSection.classList.contains("is-hidden")) {
-            footer.scrollIntoView({ behavior: "smooth" });
-            return;
-        }
-    }
-
-    // default to index for any other target
-    shopSection.classList.add("is-hidden");
-    indexSection.classList.remove("is-hidden");
-    bodyEl.classList.remove("shop-visible");
-
-    if (target === "footer" && footer) {
-        footer.scrollIntoView({ behavior: "smooth" });
-    } else {
-        window.scrollTo({ top: 0, behavior: "smooth" });
-    }
+    window.scrollTo({ top: 0, behavior: "smooth" });
 };
 
-navButtons.forEach((button) => {
-    button.addEventListener("click", () => showSection(button.dataset.target));
+navButtons.forEach((button, index) => {
+    if (index === 0) {
+        button.addEventListener("click", () => showSection("shop"));
+        return;
+    }
+
+    if (index === 1) {
+        button.addEventListener("click", () => showSection("drops"));
+        return;
+    }
+
+    if (index === 2) {
+        button.addEventListener("click", () => showSection("index", () => footer?.scrollIntoView({ behavior: "smooth" })));
+    }
 });
 
 if (logoButton) {

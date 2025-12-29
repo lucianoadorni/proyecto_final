@@ -37,7 +37,7 @@ nav {
     z-index: 2;
 }
 
-body.shop-visible nav {
+body.nav-sticky nav {
     position: sticky;
 }
 
