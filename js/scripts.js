@@ -8,13 +8,18 @@ const stickyClass = "nav-sticky";
 const bodyElement = document.body;
 const sections = [indexSection, shopSection, dropsSection];
 
+// NAVIGATION JS
+
+// en la mayoria de consts utilize funciones anonimas para recortar las lineas.
 const hideSections = () => {
+    // utilize el optional chaining para que no haya errores si se llega a quitar el boton
     sections.forEach((section) => section?.classList.add("is-hidden"));
 };
 
 const showSection = (section, afterShow) => {
     hideSections();
 
+    // error correcti8on de copilot.
     const isShop = section === "shop" && shopSection;
     const isDrops = section === "drops" && dropsSection;
     const isIndex = !isShop && !isDrops && indexSection;
@@ -57,6 +62,8 @@ if (logoButton) {
     logoButton.addEventListener("click", () => showSection("index"));
 }
 
+// SHOP JS
+
 // hover change image on shop.
 const shopImg = document.querySelectorAll("#miniShop .squareShop img")
 shopImg.forEach(image => {
@@ -70,3 +77,6 @@ shopImg.forEach(image => {
         image.src = originalSrc;
     });
 });
+
+// ITEM JS
+

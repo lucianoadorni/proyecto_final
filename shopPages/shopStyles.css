@@ -1,0 +1,33 @@
+/* para no depender de JS */
+nav {
+    position: sticky;
+}
+
+#theWholePage {
+    display: flex;
+}
+
+#itemImages {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+    width: 60%;
+    padding-right: 2em;
+}
+
+#boringTexts {
+    position: sticky;
+    top: 12vmax;
+    align-self: flex-start;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+    width: 40%;
+}
+
+#itemImages img{
+    display: block;
+    width: 100%;
+}
