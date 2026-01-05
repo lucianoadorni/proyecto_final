@@ -78,5 +78,18 @@ shopImg.forEach(image => {
     });
 });
 
-// ITEM JS
-
+// SHOP ITEM JS
+// con copilot logre crear este listener que precarga la pagina con la seccion correcta.
+window.addEventListener("DOMContentLoaded", () => {
+    const hash = window.location.hash.substring(1);
+    
+    if (hash === "shop") {
+        showSection("shop");
+    } else if (hash === "drops") {
+        showSection("drops");
+    } else if (hash === "footer") {
+        showSection("index", () => footer?.scrollIntoView({ behavior: "smooth" }));
+    } else {
+        showSection("index");
+    }
+});

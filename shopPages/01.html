@@ -7,6 +7,9 @@
 
     <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
 
+    <!-- fontawesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
     <!-- general css -->
     <link rel="stylesheet" href="../css/mainStyles.css">
     <!-- this page css -->
@@ -16,15 +19,22 @@
 <body>
     <!-- navbar. -->
     <nav>
-        <button id="mainLogo" type="button" aria-label="Espada de Luna">
+        <a href="../index.html" id="mainLogo" aria-label="Espada de Luna">
             <img src="../media/logo.png" alt="brand logo">
-        </button>
+        </a>
         <ul>
-            <li><button type="button">SHOP</button></li>
-            <li><button type="button">LATESTS DROPS</button></li>
-            <li><button type="button">ABOUT</button></li>
+            <li><a href="../index.html#shop"><button type="button">SHOP</button></a></li>
+            <li><a href="../index.html#drops"><button type="button">LATESTS DROPS</button></a></li>
+            <li><a href="../index.html#footer"><button type="button">ABOUT</button></a></li>
         </ul>
     </nav>
+
+
+    <!-- back button -->
+    <a href="../index.html#shop" id="backButton" aria-label="Volver a la tienda">
+        <i class="fas fa-arrow-left"></i>
+        <span>BACK TO SHOP</span>
+    </a>
 
     <div id="theWholePage">
         <section id="itemImages">
