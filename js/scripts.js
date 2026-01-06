@@ -79,17 +79,21 @@ shopImg.forEach(image => {
 });
 
 // SHOP ITEM JS
-// con copilot logre crear este listener que precarga la pagina con la seccion correcta.
-window.addEventListener("DOMContentLoaded", () => {
-    const hash = window.location.hash.substring(1);
-    
-    if (hash === "shop") {
-        showSection("shop");
-    } else if (hash === "drops") {
-        showSection("drops");
-    } else if (hash === "footer") {
-        showSection("index", () => footer?.scrollIntoView({ behavior: "smooth" }));
-    } else {
-        showSection("index");
-    }
-});
+// con copilot logre crear elemento que sabe que pagina cargar con saber el #
+const hash = window.location.hash.substring(1);
+
+if (hash === "shop") {
+    showSection("shop");
+} else if (hash === "drops") {
+    showSection("drops");
+} else if (hash === "footer") {
+    showSection("index", () => footer?.scrollIntoView({ behavior: "smooth" }));
+} else {
+    showSection("index");
+}
+
+// update el title de la pagina con el item
+const productTitle = document.querySelector("#boringTexts h2");
+if (productTitle) {
+    document.title = `${productTitle.textContent} - Espada de Luna`;
+}
