@@ -94,6 +94,7 @@ if (hash === "shop") {
 
 // update el title de la pagina con el item
 const productTitle = document.querySelector("#boringTexts h2");
+
 if (productTitle) {
     document.title = `${productTitle.textContent} - Espada de Luna`;
 }

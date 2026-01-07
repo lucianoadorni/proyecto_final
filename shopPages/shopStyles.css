@@ -1,3 +1,4 @@
+/* muchas cosas que nol funcionan en safari dependí de copilot para arreglarlo */
 /* para no depender de JS */
 nav {
     position: sticky;
@@ -58,6 +59,74 @@ nav {
     justify-content: flex-start;
     width: 40%;
 }
+
+/* SIZE SELECTOR */
+#boringTexts div:nth-child(2) ul {
+    display: flex;
+    gap: 0.5em;
+    list-style: none;
+    padding: 0;
+    margin: 0.5em 0;
+}
+
+#boringTexts div:nth-child(2) ul li {
+    min-width: 3em;
+    min-height: 3em;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 4px;
+    cursor: pointer;
+    transition: all 0.2s;
+    font-weight: 500;
+}
+
+#boringTexts div:nth-child(2) ul li:hover {
+    background-color: var(--notWhite);
+    color: var(--notBlack);
+    border-color: var(--notWhite);
+}
+
+/* COLLAPSIBLE SECTIONS */
+#boringTexts details {
+    width: 90%;
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    border-radius: 8px;
+    padding: 1em;
+    margin: 0.5em 0;
+    cursor: pointer;
+    box-sizing: border-box;
+}
+
+#boringTexts details summary {
+    font-weight: 600;
+    cursor: pointer;
+    user-select: none;
+    list-style: none;
+}
+
+#boringTexts details summary::-webkit-details-marker {
+    display: none;
+}
+
+#boringTexts details summary::after {
+    content: ' ▼';
+    font-size: 0.8em;
+    transition: transform 0.2s;
+    display: inline-block;
+}
+
+#boringTexts details[open] summary::after {
+    transform: rotate(-180deg);
+}
+
+#boringTexts details ul {
+    margin-top: 1em;
+    padding-left: 1.5em;
+}
+
+/* DEL OTRO LADO */
 
 #itemImages img{
     display: block;
