@@ -63,7 +63,6 @@ if (logoButton) {
 }
 
 // SHOP JS
-
 // hover change image on shop.
 const shopImg = document.querySelectorAll("#miniShop .squareShop img")
 shopImg.forEach(image => {
@@ -94,7 +93,32 @@ if (hash === "shop") {
 
 // update el title de la pagina con el item
 const productTitle = document.querySelector("#boringTexts h2");
-
 if (productTitle) {
     document.title = `${productTitle.textContent} - Espada de Luna`;
+}
+
+// FOOTER STUFF
+
+const newsletterForm = document.getElementById("newsletterForm");
+const newsletterOverlay = document.getElementById("newsletterOverlay");
+const closeOverlayButton = document.getElementById("closeOverlay");
+
+if (newsletterForm && newsletterOverlay) {
+    newsletterForm.addEventListener("submit", (event) => {
+        event.preventDefault();
+        newsletterOverlay.classList.remove("is-hidden");
+        newsletterForm.reset();
+    });
+}
+
+if (closeOverlayButton && newsletterOverlay) {
+    closeOverlayButton.addEventListener("click", () => {
+        newsletterOverlay.classList.add("is-hidden");
+    });
+
+    newsletterOverlay.addEventListener("click", (event) => {
+        if (event.target === newsletterOverlay) {
+            newsletterOverlay.classList.add("is-hidden");
+        }
+    });
 }

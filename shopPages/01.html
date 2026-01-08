@@ -9,11 +9,11 @@
 
     <!-- fontawesome -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-
     <!-- general css -->
     <link rel="stylesheet" href="../css/mainStyles.css">
     <!-- this page css -->
     <link rel="stylesheet" href="shopStyles.css">
+
     <script defer src="../js/scripts.js"></script>
 </head>
 <body>
@@ -44,7 +44,7 @@
         
         <section id="boringTexts">
             <div>
-                <h2>CROSS STUDED WHITE HOODIE</h2>
+                <h2>CROSS STUDDED WHITE HOODIE</h2>
                 <h4>120€</h4>
             </div>
             <div>
@@ -62,15 +62,15 @@
                 <summary>ABOUT IT</summary>
                 <ul>
                     <li>Designed in Madrid by ESPADA DE LUNA</li>
-                    <li></li>
-                    <li></li>
-                    <li></li>
+                    <li>Made with the highest quality control</li>
+                    <li>From the ground up approach</li>
+                    <li>Highest quality cloth utilized</li>
                 </ul>
             </details>
             <details open>
                 <summary>TAKE CARE OF IT (pls)</summary>
                 <ul>
-                    <li>Machine washable at max 30°C. Gentle cycle, always wash with similar colours.</li>
+                    <li>Machine washable at max 30°C. Gentle cycle, always wash with similar colors.</li>
                     <li>If your sweatpants are part of a set make sure to wash the set together.</li>
                     <li>We recommend turning the garment inside out when washing to protect the design.</li>
                     <li>Hang to dry. Do not bleach. Do not iron.</li>
@@ -80,11 +80,11 @@
     </div>
     
     <!-- footer. -->
-    <footer id="footer">
+        <footer id="footer">
         <div>
             <p>Keep updated with us and be the first to know about exclusive new drops and collections.</p>
-            <form action="" method="post">
-                <input type="email" name="" id="" placeholder="your mail ;p">
+            <form id="newsletterForm" action="" method="post">
+                <input type="email" name="email" id="newsletterEmail" placeholder="your mail ;p" required>
                 <input type="submit" value="SIGN UP">
             </form>
         </div>
@@ -93,5 +93,14 @@
             <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3037.3436515310104!2d-3.7083114999999993!3d40.4233888!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd4229adaf8b2689%3A0x7f09daa99a9a99a0!2sEspada%20de%20Luna!5e0!3m2!1ses!2ses!4v1766408597099!5m2!1ses!2ses" width="400" height="200" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
         </div>
     </footer>
+
+    <!-- alerta de email newsletter -->
+    <div id="newsletterOverlay" class="overlay is-hidden">
+        <div class="overlay-content">
+            <h2>Thank you for registering!</h2>
+            <p>You'll be the first to know about our new drops.</p>
+            <button id="closeOverlay" type="button">CLOSE</button>
+        </div>
+    </div>
 </body>
 </html>
