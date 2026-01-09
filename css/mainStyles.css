@@ -180,6 +180,8 @@ footer div form {
     background-color: #c41639;
 }
 
+/* EMAIL FRAME ANIMATION */
+
 @keyframes fadeIn {
     from {
         opacity: 0;

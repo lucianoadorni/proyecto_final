@@ -1,3 +1,5 @@
+// hay muchos eror corrections puestos por copilot mayoritariamente como el "boolean()" o el uso de chaining ?.
+
 const indexSection = document.getElementById("theIndex");
 const shopSection = document.getElementById("theShop");
 const dropsSection = document.getElementById("theDrops");
@@ -19,7 +21,7 @@ const hideSections = () => {
 const showSection = (section, afterShow) => {
     hideSections();
 
-    // error correcti8on de copilot.
+    // error correction de copilot.
     const isShop = section === "shop" && shopSection;
     const isDrops = section === "drops" && dropsSection;
     const isIndex = !isShop && !isDrops && indexSection;
@@ -45,15 +47,9 @@ const showSection = (section, afterShow) => {
 navButtons.forEach((button, index) => {
     if (index === 0) {
         button.addEventListener("click", () => showSection("shop"));
-        return;
-    }
-
-    if (index === 1) {
+    } else if (index === 1) {
         button.addEventListener("click", () => showSection("drops"));
-        return;
-    }
-
-    if (index === 2) {
+    } else if (index === 2) {
         button.addEventListener("click", () => showSection("index", () => footer?.scrollIntoView({ behavior: "smooth" })));
     }
 });
@@ -93,12 +89,12 @@ if (hash === "shop") {
 
 // update el title de la pagina con el item
 const productTitle = document.querySelector("#boringTexts h2");
+// un if para verificar si existe EXACTAMENTE el texto del item porque si no se actualizaria en cualquier pagina.
 if (productTitle) {
     document.title = `${productTitle.textContent} - Espada de Luna`;
 }
 
 // FOOTER STUFF
-
 const newsletterForm = document.getElementById("newsletterForm");
 const newsletterOverlay = document.getElementById("newsletterOverlay");
 const closeOverlayButton = document.getElementById("closeOverlay");
