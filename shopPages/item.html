@@ -14,6 +14,7 @@
     <!-- this page css -->
     <link rel="stylesheet" href="shopStyles.css">
 
+    <script defer src="../js/products.js"></script>
     <script defer src="../js/scripts.js"></script>
 </head>
 <body>
@@ -38,49 +39,38 @@
 
     <div id="theWholePage">
         <section id="itemImages">
-            <img src="../media/shopImg/1.jpg" alt="">
-            <img src="../media/shopImg/1_1.jpg" alt="">
+            <!-- Las imágenes se cargan dinámicamente -->
         </section>
         
         <section id="boringTexts">
             <div>
-                <h2>CROSS STUDDED WHITE HOODIE</h2>
-                <h4>120€</h4>
+                <h2 id="productName">Loading...</h2>
+                <h4 id="productPrice"></h4>
             </div>
-            <div>
+            <div id="sizesSection">
                 <h4>Available sizes:</h4>
-                <ul>
-                    <li>XS</li>
-                    <li>S</li>
-                    <li>M</li>
-                    <li>L</li>
-                    <li>XL</li>
+                <ul id="sizesList">
+                    <!-- Las tallas se cargan dinámicamente -->
                 </ul>
             </div>
             <!-- utilize details y summary siendo que son secciones colapsables nativas de html segun w3 -->
-            <details open>
+            <details id="aboutSection" open>
                 <summary>ABOUT IT</summary>
-                <ul>
-                    <li>Designed in Madrid by ESPADA DE LUNA</li>
-                    <li>Made with the highest quality control</li>
-                    <li>From the ground up approach</li>
-                    <li>Highest quality cloth utilized</li>
+                <ul id="aboutList">
+                    <!-- Se carga dinámicamente -->
                 </ul>
             </details>
-            <details open>
+            <details id="careSection" open>
                 <summary>TAKE CARE OF IT (pls)</summary>
-                <ul>
-                    <li>Machine washable at max 30°C. Gentle cycle, always wash with similar colors.</li>
-                    <li>If your sweatpants are part of a set make sure to wash the set together.</li>
-                    <li>We recommend turning the garment inside out when washing to protect the design.</li>
-                    <li>Hang to dry. Do not bleach. Do not iron.</li>
+                <ul id="careList">
+                    <!-- Se carga dinámicamente -->
                 </ul>
             </details>
         </section>
     </div>
     
     <!-- footer. -->
-        <footer id="footer">
+    <footer id="footer">
         <div>
             <p>Keep updated with us and be the first to know about exclusive new drops and collections.</p>
             <form id="newsletterForm" action="" method="post">

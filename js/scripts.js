@@ -59,8 +59,8 @@ if (logoButton) {
 }
 
 // SHOP JS
-// hover change image on shop.
-const shopImg = document.querySelectorAll("#miniShop .squareShop img")
+// hover change image on shop e ignora en clase "no-hover" con un simple selector css
+const shopImg = document.querySelectorAll("#miniShop .squareShop:not(.no-hover) img")
 shopImg.forEach(image => {
     const originalSrc = image.src;
     image.addEventListener("mouseover", () => {
@@ -87,12 +87,93 @@ if (hash === "shop") {
     showSection("index");
 }
 
-// update el title de la pagina con el item
-const productTitle = document.querySelector("#boringTexts h2");
-// un if para verificar si existe EXACTAMENTE el texto del item porque si no se actualizaria en cualquier pagina.
-if (productTitle) {
-    document.title = `${productTitle.textContent} - Espada de Luna`;
-}
+// DYNAMIC PRODUCT PAGE
+// carga el producto basado en el id de la URL (?id=1)
+// con un poco de ayuda de copilot logre entender y utilizar los id de las URLs
+const loadProduct = () => {
+    const urlParams = new URLSearchParams(window.location.search);
+    const productId = urlParams.get('id');
+    const product = products[productId];
+
+    // failsaves creados por copilot.
+    if (typeof products === 'undefined' || !productId) return;
+    if (!product) {
+        window.location.href = '../index.html#shop';
+        return;
+    }
+    
+    // cargar nombre y precio en el item.html...
+    const nameElement = document.getElementById('productName');
+    const priceElement = document.getElementById('productPrice');
+    if (nameElement) nameElement.textContent = product.name;
+    if (priceElement) priceElement.textContent = product.price;
+    
+    // cargar imágenes...
+    const imagesSection = document.getElementById('itemImages');
+    if (imagesSection) {
+        imagesSection.innerHTML = '';
+        product.images.forEach(img => {
+            const imgElement = document.createElement('img');
+            imgElement.src = `../media/shopImg/${img}`;
+            imgElement.alt = product.name;
+            imagesSection.appendChild(imgElement);
+        });
+    }
+    
+    // cargar tallas... o esconderlas si no, con null...
+    const sizesSection = document.getElementById('sizesSection');
+    const sizesList = document.getElementById('sizesList');
+    if (sizesSection && sizesList) {
+        if (product.sizes && product.sizes.length > 0) {
+            sizesList.innerHTML = '';
+            product.sizes.forEach(size => {
+                const li = document.createElement('li');
+                li.textContent = size;
+                sizesList.appendChild(li);
+            });
+        } else {
+            sizesSection.style.display = 'none';
+        }
+    }
+    
+    // cargar descripción "about" o devuelta esconder con null
+    const aboutSection = document.getElementById('aboutSection');
+    const aboutList = document.getElementById('aboutList');
+    if (aboutSection && aboutList) {
+        if (product.about && product.about.length > 0) {
+            aboutList.innerHTML = '';
+            product.about.forEach(item => {
+                const li = document.createElement('li');
+                li.textContent = item;
+                aboutList.appendChild(li);
+            });
+        } else {
+            aboutSection.style.display = 'none';
+        }
+    }
+    
+    // cargar cuidados "care" y lo mismo devuelta...
+    const careSection = document.getElementById('careSection');
+    const careList = document.getElementById('careList');
+    if (careSection && careList) {
+        if (product.care && product.care.length > 0) {
+            careList.innerHTML = '';
+            product.care.forEach(item => {
+                const li = document.createElement('li');
+                li.textContent = item;
+                careList.appendChild(li);
+            });
+        } else {
+            careSection.style.display = 'none';
+        }
+    }
+    
+    // actualizar título de la página
+    document.title = `${product.name} - Espada de Luna`;
+};
+
+// ejecutar al cargar
+loadProduct();
 
 // FOOTER STUFF
 const newsletterForm = document.getElementById("newsletterForm");
