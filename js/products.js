@@ -121,5 +121,38 @@ const products = {
             "Hang to dry. Do not bleach.",
             "Iron on reverse side only."
         ]
-    }
+    },
+    8: {
+        name: "DARK SOULS MUSHROOM NECKLACE",
+        price: "59€",
+        images: ["8.jpg"],
+        sizes: null,
+        about: [
+            "Designed in Madrid by ESPADA DE LUNA",
+            "100% premium cotton",
+            "Screen printed graphics",
+            "Regular fit with ribbed cuffs"
+        ],
+        care: [
+            null
+        ]
+    },
+    9: {
+        name: "IN MY RESTLESS TSHIRT",
+        price: "39€",
+        images: ["9.jpg", "9_1.jpg"],
+        sizes: ["S", "M", "L"],
+        about: [
+            "Designed in Madrid by ESPADA DE LUNA",
+            "100% premium cotton",
+            "Screen printed graphics",
+            "Regular fit with ribbed cuffs"
+        ],
+        care: [
+            "Machine washable at max 30°C. Gentle cycle, always wash with similar colors.",
+            "We recommend turning the garment inside out when washing to protect the design.",
+            "Hang to dry. Do not bleach.",
+            "Iron on reverse side only."
+        ]
+    },
 };

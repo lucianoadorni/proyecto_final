@@ -59,6 +59,15 @@ if (logoButton) {
 }
 
 // SHOP JS
+// guardar posicion de scroll cuando se hace clic en un producto
+// aprendi de sessionStorage en w3 viendo sobre cookies, esto tambien sirve para guardar cosas interesantes como estas...
+const shopLinks = document.querySelectorAll("#miniShop a");
+shopLinks.forEach(link => {
+    link.addEventListener("click", () => {
+        sessionStorage.setItem("shopScrollPosition", window.scrollY);
+    });
+});
+
 // hover change image on shop e ignora en clase "no-hover" con un simple selector css
 const shopImg = document.querySelectorAll("#miniShop .squareShop:not(.no-hover) img")
 shopImg.forEach(image => {
@@ -78,7 +87,14 @@ shopImg.forEach(image => {
 const hash = window.location.hash.substring(1);
 
 if (hash === "shop") {
-    showSection("shop");
+    showSection("shop", () => {
+        // restaurar posicion de scroll guardada
+        const savedPosition = sessionStorage.getItem("shopScrollPosition");
+        if (savedPosition) {
+            window.scrollTo({ top: parseInt(savedPosition), behavior: "instant" });
+            sessionStorage.removeItem("shopScrollPosition");
+        }
+    });
 } else if (hash === "drops") {
     showSection("drops");
 } else if (hash === "footer") {
