@@ -9,7 +9,6 @@ const navButtons = document.querySelectorAll("nav ul li button");
 const stickyClass = "nav-sticky";
 const bodyElement = document.body;
 const sections = [indexSection, shopSection, dropsSection];
-
 // NAVIGATION JS
 
 // en la mayoria de consts utilize funciones anonimas para recortar las lineas.
@@ -58,6 +57,30 @@ if (logoButton) {
     logoButton.addEventListener("click", () => showSection("index"));
 }
 
+// esto ya es para responsive pero sigue siendo navbar
+// hambur menu
+const menuToggle = document.getElementById("menuToggle");
+const navMenu = document.getElementById("navMenu");
+
+// failsave de copilot
+if (menuToggle && navMenu) {
+    menuToggle.addEventListener("click", () => {
+        navMenu.classList.toggle("menu-open");
+        // simplisimo cambio de icono, muy facil, gracias w3
+        menuToggle.querySelector("i").classList.toggle("fa-bars");
+        menuToggle.querySelector("i").classList.toggle("fa-times");
+    });
+
+    // si tocas en un boton, pues se cierra
+    navMenu.querySelectorAll("button, a").forEach(item => {
+        item.addEventListener("click", () => {
+            navMenu.classList.remove("menu-open");
+            menuToggle.querySelector("i").classList.add("fa-bars");
+            menuToggle.querySelector("i").classList.remove("fa-times");
+        });
+    });
+}
+
 // SHOP JS
 // guardar posicion de scroll cuando se hace clic en un producto
 // aprendi de sessionStorage en w3 viendo sobre cookies, esto tambien sirve para guardar cosas interesantes como estas...
@@ -85,7 +108,6 @@ shopImg.forEach(image => {
 // SHOP ITEM JS
 // con copilot logre crear elemento que sabe que pagina cargar con saber el #
 const hash = window.location.hash.substring(1);
-
 if (hash === "shop") {
     showSection("shop", () => {
         // restaurar posicion de scroll guardada
@@ -196,10 +218,14 @@ const newsletterForm = document.getElementById("newsletterForm");
 const newsletterOverlay = document.getElementById("newsletterOverlay");
 const closeOverlayButton = document.getElementById("closeOverlay");
 
-if (newsletterForm && newsletterOverlay) {
+// por alguna razon desde que hice el responsive esto no funciona????
+//TODO
+if (newsletterForm) {
     newsletterForm.addEventListener("submit", (event) => {
         event.preventDefault();
-        newsletterOverlay.classList.remove("is-hidden");
+        if (newsletterOverlay) {
+            newsletterOverlay.classList.remove("is-hidden");
+        }
         newsletterForm.reset();
     });
 }

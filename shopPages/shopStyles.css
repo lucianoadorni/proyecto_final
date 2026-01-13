@@ -132,3 +132,40 @@ nav {
     display: block;
     width: 100%;
 }
+
+/* responsive de los items */
+@media (max-width: 900px) {
+    #theWholePage {
+        flex-direction: column-reverse;
+    }
+
+    #itemImages {
+        width: 100%;
+        padding-right: 0;
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+
+    #itemImages img {
+        width: 50%;
+    }
+
+    #boringTexts {
+        position: static;
+        width: 100%;
+        padding: 1em;
+        box-sizing: border-box;
+    }
+
+    #backButton {
+        position: static;
+        margin: 1em;
+        width: fit-content;
+    }
+}
+
+@media (max-width: 600px) {
+    #itemImages img {
+        width: 100%;
+    }
+}

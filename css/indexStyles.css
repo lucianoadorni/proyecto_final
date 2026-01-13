@@ -51,7 +51,7 @@ header video {
 .squareShop {
     width: 100%;
     max-width: 500px;
-    height: 50vmin;
+    height: 50dvh;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -88,4 +88,25 @@ header video {
     gap: 5px;
     width: 100%;
     padding: 1em 0;
+}
+
+/* responsive de shop y drops */
+@media (max-width: 900px) {
+    #miniShop {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    #latestDrops {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 600px) {
+    #miniShop {
+        grid-template-columns: 1fr;
+    }
+
+    .squareShop {
+        max-width: 100%;
+    }
 }
