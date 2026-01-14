@@ -129,12 +129,14 @@ if (hash === "shop") {
 // carga el producto basado en el id de la URL (?id=1)
 // con un poco de ayuda de copilot logre entender y utilizar los id de las URLs
 const loadProduct = () => {
+    // failsaves creados por copilot.
+    if (typeof products === 'undefined') return;
+    
     const urlParams = new URLSearchParams(window.location.search);
     const productId = urlParams.get('id');
+    if (!productId) return;
+    
     const product = products[productId];
-
-    // failsaves creados por copilot.
-    if (typeof products === 'undefined' || !productId) return;
     if (!product) {
         window.location.href = '../index.html#shop';
         return;
