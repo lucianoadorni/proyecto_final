@@ -42,7 +42,7 @@ body.nav-sticky nav {
 }
 
 nav #mainLogo {
-    width: 20%;
+    width: 15%;
     background: none;
     border: none;
     padding: 0;
@@ -217,6 +217,14 @@ footer div form {
 }
 
 @media (max-width: 900px) {
+    nav #mainLogo {
+    width: 30%;
+    background: none;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+    }
+
     #menuToggle {
         display: block;
     }
