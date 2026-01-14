@@ -2,7 +2,7 @@
 /* LANDING PAGE */
 header {
     position: relative;
-    width: 100dvw;
+    width: 100%;
     height: 100dvh;
     display: flex;
     flex-direction: column;
@@ -39,7 +39,8 @@ header video {
     grid-template-columns: repeat(4, 1fr);
     grid-template-rows: repeat(2, auto);
     gap: 5px;
-    width: 100%;
+    max-width: 2000px;
+    margin: 0 auto;
     padding-bottom: 1em;
 }
 
@@ -51,7 +52,7 @@ header video {
 .squareShop {
     width: 100%;
     max-width: 500px;
-    height: 50dvh;
+    height: 100%;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -61,10 +62,9 @@ header video {
 .squareShop img{
     display: block;
     width: 100%;
-    height: 100%;
+    aspect-ratio: 1 / 1.3;
     object-fit: cover;
     object-position: center;
-    transition: 0.2s;
 }
 
 .squareShop div {

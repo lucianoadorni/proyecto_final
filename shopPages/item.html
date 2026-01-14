@@ -5,9 +5,12 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Espada de Luna</title>
 
+    <!-- me lo pidio lighthouse t.t -->
+    <meta name="description" content="New gothic style shop in Madrid">
+
     <!-- favicon responsive a dark/light mode -->
-    <link rel="icon" href="../media/favicon-white.png" media="(prefers-color-scheme: dark)">
-    <link rel="icon" href="../media/favicon-dark.png" media="(prefers-color-scheme: light)">
+    <link rel="icon" href="../media/favicon-white.webp" media="(prefers-color-scheme: dark)">
+    <link rel="icon" href="../media/favicon-dark.webp" media="(prefers-color-scheme: light)">
 
     <!-- fontawesome -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
@@ -16,6 +19,7 @@
     <!-- this page css -->
     <link rel="stylesheet" href="shopStyles.css">
 
+    <!-- js y json -->
     <script defer src="../js/products.js"></script>
     <script defer src="../js/scripts.js"></script>
 </head>
@@ -23,8 +27,11 @@
     <!-- navbar. -->
     <nav>
         <a href="../index.html" id="mainLogo" aria-label="Espada de Luna">
-            <img src="../media/logo.png" alt="brand logo">
+            <img src="../media/logo.webp" alt="brand logo">
         </a>
+
+        <!-- supongo que es porque aqui se utliza "a" en vez de un boton y ya pero gracias a ello
+            los botones son mas grande cuando estan en mobile o tablet-->
         <button id="menuToggle" type="button" aria-label="Menu">
             <i class="fas fa-bars"></i>
         </button>
@@ -79,13 +86,13 @@
         <div>
             <p>Keep updated with us and be the first to know about exclusive new drops and collections.</p>
             <form id="newsletterForm" action="" method="post">
-                <input type="email" name="email" id="newsletterEmail" placeholder="your mail ;p" required>
+                <input type="email" name="email" id="newsletterEmail" placeholder="your mail ;p" required autocomplete>
                 <input type="submit" value="SIGN UP">
             </form>
         </div>
         <div>
             <p>Alternative fashion, accessories, handmade clothing.</p>
-            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3037.3436515310104!2d-3.7083114999999993!3d40.4233888!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd4229adaf8b2689%3A0x7f09daa99a9a99a0!2sEspada%20de%20Luna!5e0!3m2!1ses!2ses!4v1766408597099!5m2!1ses!2ses" width="400" height="200" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3037.3436515310104!2d-3.7083114999999993!3d40.4233888!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd4229adaf8b2689%3A0x7f09daa99a9a99a0!2sEspada%20de%20Luna!5e0!3m2!1ses!2ses!4v1766408597099!5m2!1ses!2ses" width="400" height="200" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="map to the shop"></iframe>
         </div>
     </footer>
 

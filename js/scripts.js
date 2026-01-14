@@ -49,7 +49,7 @@ navButtons.forEach((button, index) => {
     } else if (index === 1) {
         button.addEventListener("click", () => showSection("drops"));
     } else if (index === 2) {
-        button.addEventListener("click", () => showSection("index", () => footer?.scrollIntoView({ behavior: "smooth" })));
+        button.addEventListener("click", () => window.scrollTo({ top: document.body.scrollHeight, behavior: "smooth" }));
     }
 });
 
@@ -218,8 +218,7 @@ const newsletterForm = document.getElementById("newsletterForm");
 const newsletterOverlay = document.getElementById("newsletterOverlay");
 const closeOverlayButton = document.getElementById("closeOverlay");
 
-// por alguna razon desde que hice el responsive esto no funciona????
-//TODO
+// failsave
 if (newsletterForm) {
     newsletterForm.addEventListener("submit", (event) => {
         event.preventDefault();

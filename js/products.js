@@ -4,7 +4,7 @@ const products = {
     1: {
         name: "CROSS STUDDED WHITE HOODIE",
         price: "134€",
-        images: ["1.jpg", "1_1.jpg"],
+        images: ["1.webp", "1_1.webp"],
         sizes: ["XS", "S", "M", "L", "XL"],
         about: [
             "Designed in Madrid by ESPADA DE LUNA",
@@ -22,7 +22,7 @@ const products = {
     2: {
         name: "TRIPP HAIR LEATHER JACKET",
         price: "149€",
-        images: ["2.jpeg", "2_1.jpeg"],
+        images: ["2.webp", "2_1.webp"],
         sizes: ["S", "M", "L", "XL"],
         about: [
             "Designed in Madrid by ESPADA DE LUNA",
@@ -40,7 +40,7 @@ const products = {
     3: {
         name: "EDL BOXERS",
         price: "39€",
-        images: ["3.jpg", "3_1.jpg"],
+        images: ["3.webp", "3_1.webp"],
         sizes: ["S", "M", "L"],
         about: [
             "Designed in Madrid by ESPADA DE LUNA",
@@ -58,7 +58,7 @@ const products = {
     4: {
         name: "EDL KEYCHAIN",
         price: "9€",
-        images: ["4.jpg"],
+        images: ["4.webp"],
         sizes: null,
         about: [
             "Designed in Madrid by ESPADA DE LUNA",
@@ -71,7 +71,7 @@ const products = {
     5: {
         name: "EDL TSHIRT",
         price: "29€",
-        images: ["5.jpg", "5_1.jpg"],
+        images: ["5.webp", "5_1.webp"],
         sizes: ["XS", "S", "M", "L", "XL"],
         about: [
             "Designed in Madrid by ESPADA DE LUNA",
@@ -89,7 +89,7 @@ const products = {
     6: {
         name: "NOMORELIES LONG SLEEVE SHIRT",
         price: "29€",
-        images: ["6.jpg", "6_1.jpg"],
+        images: ["6.webp", "6_1.webp"],
         sizes: ["S", "M", "L", "XL"],
         about: [
             "Designed in Madrid by ESPADA DE LUNA",
@@ -107,7 +107,7 @@ const products = {
     7: {
         name: "SILENT HILL TSHIRT",
         price: "29€",
-        images: ["7.jpg", "7_1.jpg"],
+        images: ["7.webp", "7_1.webp"],
         sizes: ["S", "M", "L", "XL"],
         about: [
             "Designed in Madrid by ESPADA DE LUNA",
@@ -125,7 +125,7 @@ const products = {
     8: {
         name: "DARK SOULS MUSHROOM NECKLACE",
         price: "59€",
-        images: ["8.jpg"],
+        images: ["8.webp"],
         sizes: null,
         about: [
             "Designed in Madrid by ESPADA DE LUNA",
@@ -140,7 +140,7 @@ const products = {
     9: {
         name: "IN MY RESTLESS TSHIRT",
         price: "39€",
-        images: ["9.jpg", "9_1.jpg"],
+        images: ["9.webp", "9_1.webp"],
         sizes: ["S", "M", "L"],
         about: [
             "Designed in Madrid by ESPADA DE LUNA",

@@ -5,9 +5,12 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Espada de Luna</title>
 
+    <!-- me lo pidio lighthouse t.t -->
+    <meta name="description" content="New gothic style shop in Madrid">
+
     <!-- favicon responsive a dark/light mode -->
-    <link rel="icon" href="media/favicon-white.png" media="(prefers-color-scheme: dark)">
-    <link rel="icon" href="media/favicon-dark.png" media="(prefers-color-scheme: light)">
+    <link rel="icon" href="media/favicon-white.webp" media="(prefers-color-scheme: dark)">
+    <link rel="icon" href="media/favicon-dark.webp" media="(prefers-color-scheme: light)">
 
     <!-- fontawesome -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
@@ -16,13 +19,15 @@
     <link rel="stylesheet" href="css/mainStyles.css">
     <!-- this page css -->
     <link rel="stylesheet" href="css/indexStyles.css">
+    <!-- js -->
     <script defer src="js/scripts.js"></script>
+
 </head>
 <body>
     <!-- navbar. -->
     <nav>
         <button id="mainLogo" type="button" aria-label="Espada de Luna">
-            <img src="media/logo.png" alt="brand logo">
+            <img src="media/logo.webp" alt="brand logo">
         </button>
         <button id="menuToggle" type="button" aria-label="Menu">
             <i class="fas fa-bars"></i>
@@ -47,7 +52,9 @@
         <section id="miniShop">
             <a href="shopPages/item.html?id=1">
                 <div class="squareShop">
-                    <img src="media/shopImg/1.jpg" alt="">
+                    <!-- añadi loading lazy para que no explote la pagina al entrar.
+                        fue recomendado por lighthouse (gracias!) -->
+                    <img src="media/shopImg/1.webp" alt="" loading="lazy">
                     <div>
                         <h2>CROSS STUDDED WHITE HOODIE</h2>
                         <p>134€</p>
@@ -56,7 +63,7 @@
             </a>
             <a href="shopPages/item.html?id=2">
                 <div class="squareShop">
-                    <img src="media/shopImg/2.jpeg" alt="">
+                    <img src="media/shopImg/2.webp" alt="" loading="lazy">
                     <div>
                         <h2>TRIPP HAIR LEATHER JACKET</h2>
                         <p>149€</p>
@@ -65,7 +72,7 @@
             </a>
             <a href="shopPages/item.html?id=3">
                 <div class="squareShop">
-                    <img src="media/shopImg/3.jpg" alt="">
+                    <img src="media/shopImg/3.webp" alt="" loading="lazy">
                     <div>
                         <h2>EDL BOXERS</h2>
                         <p>39€</p>
@@ -74,7 +81,7 @@
             </a>
             <a href="shopPages/item.html?id=4">
                 <div class="squareShop no-hover">
-                    <img src="media/shopImg/4.jpg" alt="">
+                    <img src="media/shopImg/4.webp" alt="" loading="lazy">
                     <div>
                         <h2>EDL KEYCHAIN</h2>
                         <p>9€</p>
@@ -83,7 +90,7 @@
             </a>
             <a href="shopPages/item.html?id=5">
                 <div class="squareShop">
-                    <img src="media/shopImg/5.jpg" alt="">
+                    <img src="media/shopImg/5.webp" alt="" loading="lazy">
                     <div>
                         <h2>EDL TSHIRT</h2>
                         <p>29€</p>
@@ -92,7 +99,7 @@
             </a>
             <a href="shopPages/item.html?id=6">
                 <div class="squareShop">
-                    <img src="media/shopImg/6.jpg" alt="">
+                    <img src="media/shopImg/6.webp" alt="" loading="lazy">
                     <div>
                         <h2>NOMORELIES LONG SLEEVE SHIRT</h2>
                         <p>29€</p>
@@ -101,7 +108,7 @@
             </a>
             <a href="shopPages/item.html?id=7">
                 <div class="squareShop">
-                    <img src="media/shopImg/7.jpg" alt="">
+                    <img src="media/shopImg/7.webp" alt="" loading="lazy">
                     <div>
                         <h2>SILENT HILL TSHIRT</h2>
                         <p>29€</p>
@@ -110,7 +117,7 @@
             </a>
             <a href="shopPages/item.html?id=8">
                 <div class="squareShop no-hover">
-                    <img src="media/shopImg/8.jpg" alt="">
+                    <img src="media/shopImg/8.webp" alt="" loading="lazy">
                     <div>
                         <h2>DARK SOULS MUSHROOM NECKLACE</h2>
                         <p>59€</p>
@@ -119,7 +126,7 @@
             </a>
             <a href="shopPages/item.html?id=9">
                 <div class="squareShop">
-                    <img src="media/shopImg/9.jpg" alt="">
+                    <img src="media/shopImg/9.webp" alt="" loading="lazy">
                     <div>
                         <h2>IN MY RESTLESS TSHIRT</h2>
                         <p>39€</p>
@@ -146,13 +153,13 @@
         <div>
             <p>Keep updated with us and be the first to know about exclusive new drops and collections.</p>
             <form id="newsletterForm" action="" method="post">
-                <input type="email" name="email" id="newsletterEmail" placeholder="your mail ;p" required>
+                <input type="email" name="email" id="newsletterEmail" placeholder="your mail ;p" required autocomplete>
                 <input type="submit" value="SIGN UP">
             </form>
         </div>
         <div>
             <p>Alternative fashion, accessories, handmade clothing.</p>
-            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3037.3436515310104!2d-3.7083114999999993!3d40.4233888!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd4229adaf8b2689%3A0x7f09daa99a9a99a0!2sEspada%20de%20Luna!5e0!3m2!1ses!2ses!4v1766408597099!5m2!1ses!2ses" width="400" height="200" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3037.3436515310104!2d-3.7083114999999993!3d40.4233888!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd4229adaf8b2689%3A0x7f09daa99a9a99a0!2sEspada%20de%20Luna!5e0!3m2!1ses!2ses!4v1766408597099!5m2!1ses!2ses" width="400" height="200" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="map to the shop"></iframe>
         </div>
     </footer>
 
