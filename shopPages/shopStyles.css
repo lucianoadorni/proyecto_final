@@ -128,8 +128,7 @@ nav {
     padding-left: 1.5em;
 }
 
-/* DEL OTRO LADO */
-
+/* las imagenes */
 #itemImages img{
     display: block;
     width: 100%;
@@ -137,6 +136,12 @@ nav {
 
 /* responsive de los items */
 @media (max-width: 900px) {
+    /* porque el boton en solo items.html queda mas grande */
+    nav ul li button,
+    nav ul li a {
+        font-size: 1.2em;
+    }
+
     #theWholePage {
         flex-direction: column-reverse;
     }
